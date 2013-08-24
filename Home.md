@@ -6,3 +6,5 @@ Welcome to the momoto.github.io wiki!
 - Open Graph protocol
 - Social Plugins
 - MongoDB
+- Git
+  - Merge Strategies
