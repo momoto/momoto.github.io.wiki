@@ -1,5 +1,8 @@
 Welcome to the momoto.github.io wiki!
 
-- OpenShift
 - SSL
 - PKI
+- https://developers.facebook.com/tools/debug
+- Open Graph protocol
+- Social Plugins
+- MongoDB
