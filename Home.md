@@ -8,3 +8,5 @@ Welcome to the momoto.github.io wiki!
 - MongoDB
 - Git
   - Merge Strategies
+- postfix
+- bind
