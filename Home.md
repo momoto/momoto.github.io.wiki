@@ -15,3 +15,7 @@ Welcome to the momoto.github.io wiki!
 - JSONP
   - http://msdn.microsoft.com/ja-jp/library/ee816916.aspx
   - http://www.json-p.org/
+
+---
+
+- [Cool URIs don't change](http://www.w3.org/Provider/Style/URI)
