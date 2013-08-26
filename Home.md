@@ -1,5 +1,7 @@
 Welcome to the momoto.github.io wiki!
 
+---
+
 - SSL
 - PKI
 - https://developers.facebook.com/tools/debug
@@ -10,3 +12,6 @@ Welcome to the momoto.github.io wiki!
   - Merge Strategies
 - postfix
 - bind
+- JSONP
+  - http://msdn.microsoft.com/ja-jp/library/ee816916.aspx
+  - http://www.json-p.org/
