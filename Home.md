@@ -7,6 +7,7 @@ Welcome to the momoto.github.io wiki!
 - https://developers.facebook.com/tools/debug
 - Open Graph protocol
 - Social Plugins
+- Apache Cassandra
 - MongoDB
 - Git
   - Merge Strategies
