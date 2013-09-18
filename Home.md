@@ -52,8 +52,11 @@ Welcome to the momoto.github.io wiki!
       - reStructuredText
       - textile
   - TeX, LaTeX
-  - モデリング言語
+  - モデリング
       - UML
+      - 京大式カード
+      - KJ法
+      - CRCカード
 
 ---
 
