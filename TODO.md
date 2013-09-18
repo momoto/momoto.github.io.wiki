@@ -1,9 +1,3 @@
-Welcome to the momoto.github.io wiki!
-
----
-
-## TODO
-
 - WWW
   - Apache HTTP Server
       - mod_security
