@@ -45,6 +45,15 @@ Welcome to the momoto.github.io wiki!
 - プロジェクト管理
   - Work Breakdown Structure
   - PMBOK(R)
+- Mind Hacks
+  - ポモドーロ・テクニック
+  - 軽量マークアップ言語
+      - Markdown
+      - reStructuredText
+      - textile
+  - TeX, LaTeX
+  - モデリング言語
+      - UML
 
 ---
 
