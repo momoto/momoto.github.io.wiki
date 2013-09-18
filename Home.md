@@ -6,38 +6,45 @@ Welcome to the momoto.github.io wiki!
 
 - WWW
   - Apache HTTP Server
-    - mod_security
-    - mod_rewrite
-    - mod_ssl
-    - mod_spdy
+      - mod_security
+      - mod_rewrite
+      - mod_ssl
+      - mod_spdy
   - nginx
 - データベース
   - MySQL
   - MongoDB
   - Apache Cassandra
+- 電子メール
+  - postfix
+  - Dovecot
+  - sendmail
+  - qmail
+- DNS
+  - BIND
+- オペレーションシステム
+  - Fedora
+  - FreeBSD
+  - KNOPPIX
+  - OpenSolaris
+- プログラミング
+  - JSONP
+      - http://msdn.microsoft.com/ja-jp/library/ee816916.aspx
+      - http://www.json-p.org/
 - 暗号化
   - PKI
   - SSL/TLS
   - S/MIME
 - 検索エンジン最適化
-  - https://developers.facebook.com/tools/debug
   - Open Graph protocol
-  - Social Plugins
-
-- Git
-  - Merge Strategies
-- postfix
-- bind
-- JSONP
-  - http://msdn.microsoft.com/ja-jp/library/ee816916.aspx
-  - http://www.json-p.org/
-- Work Breakdown Structure
-- PMBOK(R)
-
-- Fedora
-- FreeBSD
-- KNOPPIX
-- OpenSolaris
+  - ソーシャルプラグイン
+      - https://developers.facebook.com/tools/debug
+- バージョン管理
+  - Git
+      - Merge Strategies
+- プロジェクト管理
+  - Work Breakdown Structure
+  - PMBOK(R)
 
 ---
 
