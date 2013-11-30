@@ -10,7 +10,7 @@ gem install chef
 gem install knife-solo
 ```
 
-###### 2. Configuring
+###### 2. `knife configuring`
 
 ###### 3. `knife solo init {repository_name}`
 
