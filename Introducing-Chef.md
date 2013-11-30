@@ -1,0 +1,2 @@
+- http://metasearch.sourceforge.jp/wiki/index.php?Chef
+- http://shrkw.hatenablog.com/entry/configure_with_chef-solo_and_knife-solo
