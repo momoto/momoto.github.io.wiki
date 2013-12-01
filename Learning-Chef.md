@@ -60,11 +60,11 @@ chef-webui
 ##### Creating a coookbook
 
 ```
-knife cookbook create mycookbook -o .
-** Creating cookbook mycookbook
-** Creating README for cookbook: mycookbook
-** Creating CHANGELOG for cookbook: mycookbook
-** Creating metadata for cookbook: mycookbook
+git clone https://github.com/opscode-cookbooks/yum.git
+cd yum/
+knife cookbook site vendor yum -o .
+knife cookbook upload yum -o .
+knife cookbook list
 ```
 
 ##### `knife solo init {repository_name}`
