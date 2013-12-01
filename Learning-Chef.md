@@ -3,7 +3,7 @@
 
 ---
 
-###### 1. Installing
+##### 1. Installing
 
 **Using Ruby Gem**
 
@@ -26,7 +26,7 @@ sudo chef-server-ctl reconfigure
 sudo chef-server-ctl test
 ```
 
-###### 2. Client Setup
+##### 2. Client Setup
 
 ```
 (server) scp /etc/chef-server/admin.pem {CLIENT_USER}@{CLIENT_HOST}:~/.chef/
@@ -34,6 +34,14 @@ sudo chef-server-ctl test
 (client) knife client list
 chef-validator
 chef-webui
+```
+
+##### 3. Workstation Setup
+
+```
+(server) knife client create {WORKSTATION_HOST} -a -e vi -f {WORKSTATION_HOST}.pem
+(server) scp {WORKSTATION_HOST}.pem {WORKSTATION_USER}@{WORKSTATION_HOST}:~/tmp
+
 ```
 
 ###### 3. `knife solo init {repository_name}`
