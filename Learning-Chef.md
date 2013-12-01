@@ -71,20 +71,7 @@ chef-webui
 
 ```
 (workstation) knife role create www -e vi
-
-  "run_list": [
-    "recipe[yum]"
-  ],
-
 (workstation) knife role show www
-chef_type:           role
-default_attributes:
-description:         
-env_run_lists:
-json_class:          Chef::Role
-name:                www
-override_attributes:
-run_list:            recipe[yum]
 ```
 
 ###### Creating a node
@@ -92,6 +79,7 @@ run_list:            recipe[yum]
 ```
 knife node create {NODE_NAME} -e vi
 knife node run_list add {NODE_NAME} 'recipe[{RECIPE_NAME}]'
+knife node run_list add {NODE_NAME} 'role[{ROLE_NAME}]'
 ```
 
 ###### Bootstrapping
