@@ -5,9 +5,17 @@
 
 ###### 1. Installing
 
+**Using Ruby Gem**
+
 ```
 gem install chef
 gem install knife-solo
+```
+
+**Using rpm** (http://www.opscode.com/chef/install/)
+
+```
+rpm -ivh https://opscode-omnibus-packages.s3.amazonaws.com/el/6/x86_64/chef-11.8.0-1.el6.x86_64.rpm
 ```
 
 ###### 2. `knife configuring`
