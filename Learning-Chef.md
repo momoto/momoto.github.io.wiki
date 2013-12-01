@@ -65,6 +65,7 @@ cd yum/
 knife cookbook site vendor yum -o .
 knife cookbook upload yum -o .
 knife cookbook list
+  yum   2.4.2
 ```
 
 ##### `knife solo init {repository_name}`
