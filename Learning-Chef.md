@@ -57,15 +57,34 @@ chef-webui
 ```
 
 
-##### Creating a coookbook
+##### Creating coookbooks and Roles
 
 ```
-git clone https://github.com/opscode-cookbooks/yum.git
-cd yum/
-knife cookbook site vendor yum -o .
-knife cookbook upload yum -o .
-knife cookbook list
-  yum   2.4.2
+(workstation) git clone https://github.com/opscode-cookbooks/yum.git
+(workstation) cd yum/
+(workstation) knife cookbook site vendor yum -o .
+(workstation) knife cookbook upload yum -o .
+(workstation) knife cookbook list
+(workstation)   yum   2.4.2
+```
+
+```
+(workstation) knife role create www -e vi
+
+  "run_list": [
+    "recipe[yum]"
+  ],
+
+(workstation) knife role show www
+chef_type:           role
+default_attributes:
+description:         
+env_run_lists:
+json_class:          Chef::Role
+name:                www
+override_attributes:
+run_list:            recipe[yum]
+
 ```
 
 ##### `knife solo init {repository_name}`
