@@ -56,7 +56,7 @@ chef-validator
 chef-webui
 ```
 
-###### Creating Coookbooks
+###### Creating a coookbook
 
 ```
 (workstation) git clone https://github.com/opscode-cookbooks/yum.git
@@ -67,7 +67,7 @@ chef-webui
 (workstation)   yum   2.4.2
 ```
 
-###### Creating Role
+###### Creating a role
 
 ```
 (workstation) knife role create www -e vi
@@ -103,4 +103,3 @@ Creating kitchen...
 Creating knife.rb in kitchen...
 Creating cupboards...
 ```
-
