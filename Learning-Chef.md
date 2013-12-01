@@ -56,7 +56,18 @@ chef-validator
 chef-webui
 ```
 
-###### 3. `knife solo init {repository_name}`
+
+##### Creating a coookbook
+
+```
+knife cookbook create mycookbook -o .
+** Creating cookbook mycookbook
+** Creating README for cookbook: mycookbook
+** Creating CHANGELOG for cookbook: mycookbook
+** Creating metadata for cookbook: mycookbook
+```
+
+##### `knife solo init {repository_name}`
 
 ```
 Creating kitchen...
