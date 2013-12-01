@@ -56,8 +56,7 @@ chef-validator
 chef-webui
 ```
 
-
-##### Creating coookbooks and Roles
+###### Creating Coookbooks
 
 ```
 (workstation) git clone https://github.com/opscode-cookbooks/yum.git
@@ -67,6 +66,8 @@ chef-webui
 (workstation) knife cookbook list
 (workstation)   yum   2.4.2
 ```
+
+###### Creating Role
 
 ```
 (workstation) knife role create www -e vi
@@ -84,7 +85,28 @@ json_class:          Chef::Role
 name:                www
 override_attributes:
 run_list:            recipe[yum]
+```
 
+###### `knife node create www01 -e vi`
+
+```
+  "run_list": [
+    "role[www]"
+  ]
+```
+
+###### Bootstrapping
+
+```
+knife bootstrap {CLIENT_HOST} -x {USER_NAME} --sudo -N {NODE_NAME} -V
+Bootstrapping Chef on {CLIENT_HOST}
+{CLIENT_HOST} Starting Chef Client, version 11.8.0
+{CLIENT_HOST} resolving cookbooks for run list: []
+{CLIENT_HOST} Synchronizing Cookbooks:
+{CLIENT_HOST} Compiling Cookbooks...
+{CLIENT_HOST} WARN: Node test has an empty run list.
+{CLIENT_HOST} Converging 0 resources
+{CLIENT_HOST} Chef Client finished, 0 resources updated
 ```
 
 ##### `knife solo init {repository_name}`
