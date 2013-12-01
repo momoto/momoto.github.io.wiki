@@ -49,7 +49,11 @@ chef-webui
 (workstation) $ sudo mv ~/tmp/chef-validator.pem /etc/chef-workstation/
 (workstation) $ sudo chown root:root /etc/chef-workstation/chef-validator.pem 
 (workstation) $ sudo chmod 0400 /etc/chef-workstation/chef-validator.pem 
-
+(workstation) $ sudo knife configure
+(workstation) $ sudo knife client list -c /etc/chef-workstation/knife.rb 
+192.168.56.3
+chef-validator
+chef-webui
 ```
 
 ###### 3. `knife solo init {repository_name}`
