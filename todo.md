@@ -1,10 +1,3 @@
-### 短期目標
-
-1. Installing mod_security on Apache HTTP Server
-2. Installing Alternative PHP Cache (APC)
-
-### 中・長期目標
-
 - WWW
   - Apache HTTP Server
       - mod_security
@@ -29,6 +22,8 @@
   - KNOPPIX
   - OpenSolaris
 - プログラミング
+  - PHP
+    - Alternative PHP Cache (APC)
   - JSONP
       - http://msdn.microsoft.com/ja-jp/library/ee816916.aspx
       - http://www.json-p.org/
