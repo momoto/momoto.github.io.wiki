@@ -41,7 +41,7 @@ chef-webui
 ```
 (server) knife client create {WORKSTATION_HOST} -a -e vi -f {WORKSTATION_HOST}.pem
 (server) scp {WORKSTATION_HOST}.pem {WORKSTATION_USER}@{WORKSTATION_HOST}:~/tmp
-
+(server) cat /etc/chef-server/chef-validator.pem | ssh -l {WORKSTATION_USER} {WORKSTATION_HOST} 'cat > ~/tmp/chef-validator.pem'
 ```
 
 ###### 3. `knife solo init {repository_name}`
