@@ -1,10 +1,7 @@
 ### 短期目標
 
-1. mod_securityの導入方法
-2. yumをつかってApache HTTP Serverをインストールする
-3. Redmineのバックアップとリストアの方法
-4. HYPER-Vの基本的な利用方法
-5. Alternative PHP Cache (APC)の導入方法
+1. Installing mod_security on Apache HTTP Server
+2. Installing Alternative PHP Cache (APC)
 
 ### 中・長期目標
 
