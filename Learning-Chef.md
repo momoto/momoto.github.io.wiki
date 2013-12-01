@@ -26,10 +26,14 @@ sudo chef-server-ctl reconfigure
 sudo chef-server-ctl test
 ```
 
-###### 2. `knife configuring`
+###### 2. Client Setup
 
 ```
-# ln -s /etc/chef-server/admin.pem ~/.chef/{user}.pem
+(server) scp /etc/chef-server/admin.pem {CLIENT_USER}@{CLIENT_HOST}:~/.chef/
+(client) knife configuring
+(client) knife client list
+chef-validator
+chef-webui
 ```
 
 ###### 3. `knife solo init {repository_name}`
