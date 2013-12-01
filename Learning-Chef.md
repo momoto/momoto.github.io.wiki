@@ -87,12 +87,11 @@ override_attributes:
 run_list:            recipe[yum]
 ```
 
-###### `knife node create www01 -e vi`
+###### Creating a node
 
 ```
-  "run_list": [
-    "role[www]"
-  ]
+knife node create {NODE_NAME} -e vi
+knife node run_list add {NODE_NAME} 'recipe[{RECIPE_NAME}]'
 ```
 
 ###### Bootstrapping
