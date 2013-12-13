@@ -61,3 +61,4 @@
 - http://source.android.com/source/building.html
 - [Cool URIs don't change](http://www.w3.org/Provider/Style/URI)
 - [第3回オープンソースソフトウエア活用ビジネス実態調査](http://ossipedia.ipa.go.jp/doc/201/)
+- http://en.wikipedia.org/wiki/Bell%E2%80%93LaPadula_model
