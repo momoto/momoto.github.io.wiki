@@ -1,4 +1,6 @@
-#### サブモジュールをつくる
+### サブモジュール
+
+#### 追加
 
 ``` shell
 git submodule add <repository> [<path>]
