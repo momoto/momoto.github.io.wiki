@@ -1,4 +1,4 @@
-#### flymake-allowed-file-name-masks
+#### Emacs 24.3.1 default flymake-allowed-file-name-masks
 
 ```
 (("\\.\\(?:c\\(?:pp\\|xx\\|\\+\\+\\)?\\|CC\\)\\'"
