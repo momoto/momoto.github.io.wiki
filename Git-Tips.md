@@ -6,6 +6,11 @@
 git submodule add <repository> [<path>]
 ```
 
+```
+git rm --cached {サブモジュール名}
+git config --file .gitmodules --remove-section submodule.{サブモジュール名}
+```
+
 #### マージ・ストラテジを選択して、他のブランチとマージする
 
 ```shell
