@@ -1,3 +1,9 @@
+#### サブモジュールをつくる
+
+``` shell
+git submodule add <repository> [<path>]
+```
+
 #### マージ・ストラテジを選択して、他のブランチとマージする
 
 ```shell
