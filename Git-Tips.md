@@ -6,9 +6,17 @@
 git submodule add <repository> [<path>]
 ```
 
+#### 削除
+
 ```
 git rm --cached {サブモジュール名}
 git config --file .gitmodules --remove-section submodule.{サブモジュール名}
+```
+
+#### サブモジュールを含めてクローン
+
+```
+git clone --recursive <repository>
 ```
 
 #### マージ・ストラテジを選択して、他のブランチとマージする
