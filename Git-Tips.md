@@ -15,3 +15,9 @@ git pull -s <stragety> [<repository> [<refspec> ...]]
 ``` shell
 git reset --hard HEAD
 ```
+
+---
+
+- [git(1) Manual Page](https://www.kernel.org/pub/software/scm/git/docs/)
+- [Git入門](http://www8.atwiki.jp/git_jp/)
+- [Git - SVN Crash Course(in Japanese)](http://www.tempus.org/n-miyo/git-course-trans-ja/svn.ja.html)
