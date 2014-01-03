@@ -19,7 +19,8 @@
 
 - [Xcode](https://developer.apple.com/xcode/)
   - [Command Line Tools](https://developer.apple.com/downloads/index.action?name=command%20line%20tools)
-- [OSX GCC Installer](https://github.com/kennethreitz/osx-gcc-installer)
+  - [OSX GCC Installer](https://github.com/kennethreitz/osx-gcc-installer)
+  - [CoverStory](https://code.google.com/p/coverstory/)
 - [MacPorts](http://www.macports.org/install.php)
 - [Homebrew](http://brew.sh)
 
