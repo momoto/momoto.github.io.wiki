@@ -1,1 +1,0 @@
-<script src="https://gist.github.com/momoto/e79f6077311a6c61d9fd.js"></script>
