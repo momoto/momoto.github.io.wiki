@@ -1,7 +1,11 @@
 ### Development
 
-- [Java SDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+- [Java SE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+  - [Java SE 6](http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html)
+  - [Java SE 7](http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase7-521261.html)
 - [Eclipse](http://www.eclipse.org/downloads/)
+- [rbenv](https://github.com/sstephenson/rbenv)
+- [ruby-build](https://github.com/sstephenson/ruby-build)
 - Android IDE
   - [Android SDK](http://developer.android.com/sdk/index.html)
   - [Android Studio](http://developer.android.com/sdk/installing/studio.html)
@@ -21,13 +25,15 @@
 
 ### Virtualization
 
-- VirtualBox-4.2.12-84980-Win
-- VMware-player-5.0.2-1031769
+- [Oracle VM VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+- [VMware Player 5.0](https://my.vmware.com/web/vmware/free#desktop_end_user_computing/vmware_player/5_0)
+- [VMware Player 6.0](https://my.vmware.com/web/vmware/free#desktop_end_user_computing/vmware_player/6_0)
 
 ### Others
 
-- ChromeSetup
-- Dropbox 2.0.6
-- googledrivesync
-- SkyDriveSetup
-- ubuntuone-4.1.91.1-windows-installer
+- [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
+- [Dropbox](https://www.dropbox.com/install)
+- [Evernote](https://evernote.com/intl/jp/evernote/)
+- [Ubuntu One](https://one.ubuntu.com/downloads/)
+- [Google Drive](https://tools.google.com/dlpage/drive/)
+- [SkyDrive](http://windows.microsoft.com/ja-jp/skydrive/download)
