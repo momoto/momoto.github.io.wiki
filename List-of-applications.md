@@ -31,9 +31,7 @@
 
 ### Others
 
-- [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
-- [Dropbox](https://www.dropbox.com/install)
-- [Evernote](https://evernote.com/intl/jp/evernote/)
-- [Ubuntu One](https://one.ubuntu.com/downloads/)
-- [Google Drive](https://tools.google.com/dlpage/drive/)
-- [SkyDrive](http://windows.microsoft.com/ja-jp/skydrive/download)
+- Terminal Emulator
+  - [rxvt-unicode](http://software.schmorp.de/pkg/rxvt-unicode.html) / [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
+- Utilities
+  - [Dropbox](https://www.dropbox.com/install) / [Evernote](https://evernote.com/intl/jp/evernote/) / [Ubuntu One](https://one.ubuntu.com/downloads/) / [Google Drive](https://tools.google.com/dlpage/drive/) / [SkyDrive](http://windows.microsoft.com/ja-jp/skydrive/download)
