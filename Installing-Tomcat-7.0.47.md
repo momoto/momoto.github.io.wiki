@@ -32,3 +32,7 @@ $ export JAVA_HOME=/Library/Java/Home
 
 $ export JAVA_HOME=/usr/java/default
 ```
+
+#### Eclipse Plugin
+
+- [Sysdeo Ecplipse Tomcat Launcher Plugin](http://www.eclipsetotale.com/tomcatPlugin.html)
