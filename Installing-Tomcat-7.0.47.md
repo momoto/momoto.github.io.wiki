@@ -36,5 +36,5 @@ $ export JAVA_HOME=/usr/java/default
 #### Eclipse Plugin
 
 - [Eclipse Web Tools Platform](http://www.eclipse.org/webtools/)
-  - [Software repository URL](http://download.eclipse.org/webtools/repository/juno/)
+  - http://download.eclipse.org/webtools/repository/juno/
 - [Sysdeo Ecplipse Tomcat Launcher Plugin](http://www.eclipsetotale.com/tomcatPlugin.html)
