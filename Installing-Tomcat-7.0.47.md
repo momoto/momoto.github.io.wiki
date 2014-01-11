@@ -38,3 +38,22 @@ $ export JAVA_HOME=/usr/java/default
 - [Eclipse Web Tools Platform](http://www.eclipse.org/webtools/)
   - http://download.eclipse.org/webtools/repository/juno/
 - [Sysdeo Ecplipse Tomcat Launcher Plugin](http://www.eclipsetotale.com/tomcatPlugin.html)
+
+
+#### Tips: Accessing Tomcat via local loopback address (Mac OS X)
+
+```
+$ sudo ifconfig lo0 alias 127.0.0.3
+$ echo "127.0.0.3 tomcat.localhost" | sudo tee -a /etc/hosts
+$ sudo vi /private/etc/apache2/other/tomcat.conf
+
+  <virtualhost tomcat.localhost>
+    ServerName tomcat.localhost
+    <Location />
+      ProxyPass ajp://localhost:8009/
+    </Location>
+  </virtualhost>
+
+$ sudo apachectl -k restart
+```
+
