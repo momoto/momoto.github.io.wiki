@@ -17,7 +17,7 @@ Architecture:   x86_64
 JVM Version:    1.6.0_65-b14-462-11M4609
 JVM Vendor:     Apple Inc.
 
-export JAVA_HOME='/Library/Java/Home'
+$ export JAVA_HOME=/Library/Java/Home
 ```
 
 #### CentOS 5.9
