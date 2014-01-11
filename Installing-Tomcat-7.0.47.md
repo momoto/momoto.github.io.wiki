@@ -57,3 +57,10 @@ $ sudo vi /private/etc/apache2/other/tomcat.conf
 $ sudo apachectl -k restart
 ```
 
+```
+$ vi ~/Library/LaunchAgents/homebrew.mxcl.jenkins.plist 
+$ launchctl stop homebrew.mxcl.jenkins
+$ launchctl unload ~/Library/LaunchAgents/homebrew.mxcl.jenkins.plist 
+$ launchctl load ~/Library/LaunchAgents/homebrew.mxcl.jenkins.plist 
+$ launchctl start homebrew.mxcl.jenkins
+```
