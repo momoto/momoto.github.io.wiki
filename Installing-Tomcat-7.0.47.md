@@ -16,15 +16,19 @@ OS Version:     10.9.1
 Architecture:   x86_64
 JVM Version:    1.6.0_65-b14-462-11M4609
 JVM Vendor:     Apple Inc.
+
+export JAVA_HOME='/Library/Java/Home'
 ```
 
 #### CentOS 5.9
 
-```
+``` bash
 # wget http://ftp.yz.yamagata-u.ac.jp/pub/network/apache/tomcat/tomcat-7/v7.0.47/bin/apache-tomcat-7.0.47.tar.gz
 # tar xfz apache-tomcat-7.0.47.tar.gz
 # mv apache-tomcat-7.0.47 /usr/local/
 # cd /usr/local/apache-tomcat-7.0.47/
 # useradd -s /sbin/nologin tomcat
 # chown -R tomcat. .
+
+$ export JAVA_HOME=/usr/java/default
 ```
