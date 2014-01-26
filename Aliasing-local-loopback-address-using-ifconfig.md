@@ -28,3 +28,8 @@ PING 127.0.0.2 (127.0.0.2): 56 data bytes
 3 packets transmitted, 3 packets received, 0.0% packet loss
 round-trip min/avg/max/stddev = 0.082/0.088/0.099/0.008 ms
 ```
+
+```
+sudo ifconfig lo0 inet 127.0.0.1 netmask 255.0.0.0
+sudo ifconfig lo0 inet 127.0.0.2 add
+```
