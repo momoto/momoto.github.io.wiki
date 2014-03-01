@@ -6,6 +6,7 @@
 - [Eclipse](http://www.eclipse.org/downloads/)
 - [rbenv](https://github.com/sstephenson/rbenv)
 - [ruby-build](https://github.com/sstephenson/ruby-build)
+- [heroku toolbelt](https://toolbelt.heroku.com/)
 - Android IDE
   - [Android SDK](http://developer.android.com/sdk/index.html)
   - [Android Studio](http://developer.android.com/sdk/installing/studio.html)
