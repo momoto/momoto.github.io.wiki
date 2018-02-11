@@ -15,7 +15,7 @@ The wiki itself is actually a git repository, which means you can clone it, edit
 Go ahead and try:
 
 ```
-$ git clone https://github.com/momoto/momoto.github.io.wiki.git
+$ git clone git@github.com:momoto/momoto.github.io.wiki.git
 ```
 
 Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
