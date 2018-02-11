@@ -92,13 +92,14 @@ Wiki pages are normal files, with the .md extension. You can edit them locally, 
 **Translation**
 
 - https://www.transifex.com/microsoft-oss/
+- [TODO] https://docs.microsoft.com/ja-jp/visualstudio/extensibility/breaking-changes-2017
+- [TODO] https://docs.microsoft.com/ja-jp/visualstudio/extensibility/how-to-migrate-extensibility-projects-to-visual-studio-2017
+- [TODO] https://docs.microsoft.com/ja-jp/aspnet/web-api/overview/odata-support-in-aspnet-web-api/odata-v3/calling-an-odata-service-from-a-net-client
 - [DONE] https://docs.microsoft.com/ja-jp/sql/linux/quickstart-install-connect-docker
 - [DONE] https://docs.microsoft.com/ja-jp/sql/analysis-services/analysis-services
 - [DONE] https://docs.microsoft.com/ja-jp/dotnet/framework/windows-workflow-foundation/persistence-participants
 - [DONE] https://docs.microsoft.com/ja-jp/sql/sql-server/install/uninstall-an-existing-instance-of-sql-server-setup
 - [DONE] https://docs.microsoft.com/ja-jp/aspnet/web-api/overview/odata-support-in-aspnet-web-api/odata-v4/create-an-odata-v4-client-app
-- [TODO] https://docs.microsoft.com/ja-jp/azure/active-directory/active-directory-apps-permissions-consent
-- https://docs.microsoft.com/ja-jp/aspnet/web-api/overview/odata-support-in-aspnet-web-api/odata-v3/calling-an-odata-service-from-a-net-client
 
 **docs.microsoft.com**
 
