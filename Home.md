@@ -29,3 +29,11 @@ Wiki pages are normal files, with the .md extension. You can edit them locally, 
 - [StackOverflow](https://stackoverflow.com/users/1447074/seiji-momoto) / [Qiita](https://qiita.com/seijimomoto) / [GitHub](https://github.com/momoto) / [MDN](https://developer.mozilla.org/en-US/profiles/momoto/) / [Coderwall](https://coderwall.com/momoto)
 - [Transifex](https://www.transifex.com/user/profile/momoto/) / [LinkedIn](https://www.linkedin.com/in/seijimomoto) / [Facebook](https://www.facebook.com/seiji.momoto)
 - mirgrate from http://seijimomoto.blogspot.jp/ and from http://momoto.github.io
+
+**About me**
+
+> A software engineer living in Tokyo, who has worked in the information technology industry in Japan. Specifically, I have worked in the Open-source software (**OSS**) field as a web developer for 3+ years and have worked in the Enterprise resource planning (**ERP**) filed as a software engineer for 4+ years. Interested in: Enterprise resource planning (**ERP**).
+
+**Disclaimer**
+
+> The views and opinions are mine and do not necessarily reflect those of any.
