@@ -41,9 +41,9 @@ Wiki pages are normal files, with the .md extension. You can edit them locally, 
 **Drafts**
 
 - [Blog taxonomies](./Blog-taxonomies)
-- [Activity diagram and Statechart diagram on Docker container](./Activity diagram and Statechart diagram on Docker container)
-- [Git Cheat Sheet](Drafts/Git Cheat Sheet)
-- [How to get started deploying PHP App to Heroku](./Drafts/How to get started deploying PHP App to Heroku)
+- [Activity diagram and Statechart diagram on Docker container](./Activity-diagram-and-Statechart-diagram-on-Docker-container)
+- [Git Cheat Sheet](./Drafts/Git-Cheat-Sheet)
+- [How to get started deploying PHP App to Heroku](./How-to-get-started-deploying-PHP-App-to-Heroku)
 - [How to get started with Box API](./Drafts/How to get started with Box API)
 - [How to get started with firewalld](./Drafts/How to get started with firewalld)
 - [How to get started with Larval 5](./Drafts/How to get started with Larval 5)
