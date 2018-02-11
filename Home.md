@@ -40,6 +40,7 @@ Wiki pages are normal files, with the .md extension. You can edit them locally, 
 
 **Drafts**
 
+- [Blog taxonomies](./Blog-taxonomies)
 - [Activity diagram and Statechart diagram on Docker container](Drafts/Activity diagram and Statechart diagram on Docker container)
 - [Git Cheat Sheet](Drafts/Git Cheat Sheet)
 - [How to get started deploying PHP App to Heroku](Drafts/How to get started deploying PHP App to Heroku)
