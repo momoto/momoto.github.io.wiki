@@ -37,3 +37,17 @@ Wiki pages are normal files, with the .md extension. You can edit them locally, 
 **Disclaimer**
 
 > The views and opinions are mine and do not necessarily reflect those of any.
+
+**Drafts**
+
+- [Activity diagram and Statechart diagram on Docker container](Drafts/Activity diagram and Statechart diagram on Docker container)
+- [Git Cheat Sheet](Drafts/Git Cheat Sheet)
+- [How to get started deploying PHP App to Heroku](Drafts/How to get started deploying PHP App to Heroku)
+- [How to get started with Box API](Drafts/How to get started with Box API)
+- [How to get started with firewalld](Drafts/How to get started with firewalld)
+- [How to get started with Larval 5](Drafts/How to get started with Larval 5)
+- [How to get started with PayPal API](Drafts/How to get started with PayPal API)
+- [How to get started with UML Diragrams](Drafts/How to get started with UML Diragrams)
+- [Linux Package Management Cheat Sheet](Drafts/Linux Package Management Cheat Sheet)
+- [Linux setting up Cheat Sheet](Drafts/Linux setting up Cheat Sheet)
+- [Text processing Cheat Sheet](Drafts/Text processing Cheat Sheet)
