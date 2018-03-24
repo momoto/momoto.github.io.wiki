@@ -32,11 +32,11 @@ Wiki pages are normal files, with the .md extension. You can edit them locally, 
 
 **About me**
 
-> A software engineer living in Tokyo, who has worked in the information technology industry in Japan. Specifically, I have worked in the Open-source software (**OSS**) field as a web developer for 3+ years and have worked in the Enterprise resource planning (**ERP**) filed as a software engineer for 4+ years. Interested in: Enterprise resource planning (**ERP**).
+> A software engineer living in Tokyo, who has worked in the information technology industry in Japan. Specifically, I have worked in the Open-source software (**OSS**) field as a web developer for 3+ years and have worked in the Enterprise resource planning (**ERP**) field as a software engineer for 4+ years. Interested in: Enterprise resource planning (**ERP**).
 
 **Disclaimer**
 
-> The views and opinions are mine and do not necessarily reflect those of any.
+> The views and opinions are mine and do not necessarily reflect those of my employer.
 
 **Drafts**
 
