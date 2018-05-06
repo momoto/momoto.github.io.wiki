@@ -2,27 +2,7 @@
 
 Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
 
-**Table of contents**
-
-[TOC]
-
-## Wiki features
-
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. The [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo) shows how various elements are rendered. The [Bitbucket documentation](https://confluence.atlassian.com/x/FA4zDQ) has more information about using a wiki.
-
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
-
-Go ahead and try:
-
-```
-$ git clone git@github.com:momoto/momoto.github.io.wiki.git
-```
-
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
-
----
-
-# Profiles
+## Profiles
 
 - [MSDN](https://social.msdn.microsoft.com/Profile/Seiji+Momoto/) / [TechNet](https://social.technet.microsoft.com/Profile/Seiji+Momoto) / [NuGet](https://www.nuget.org/profiles/momoto)
  / [Dynamics Community](https://community.dynamics.com/members/seiji-momoto) / [SAP](https://people.sap.com/seiji.momoto)
@@ -36,7 +16,7 @@ Wiki pages are normal files, with the .md extension. You can edit them locally, 
 
 **Disclaimer**
 
-> The views and opinions are mine and do not necessarily reflect those of my employer.
+> The views and opinions are mine and do not necessarily represent the views of my employer.
 
 **Drafts**
 
