@@ -4,10 +4,6 @@ Welcome to your wiki! This is the default page we've installed for your convenie
 
 ## Profiles
 
-- [MSDN](https://social.msdn.microsoft.com/Profile/Seiji+Momoto/) / [TechNet](https://social.technet.microsoft.com/Profile/Seiji+Momoto) / [NuGet](https://www.nuget.org/profiles/momoto)
- / [Dynamics Community](https://community.dynamics.com/members/seiji-momoto) / [SAP](https://people.sap.com/seiji.momoto)
-- [StackOverflow](https://stackoverflow.com/users/1447074/seiji-momoto) / [Qiita](https://qiita.com/seijimomoto) / [GitHub](https://github.com/momoto) / [MDN](https://developer.mozilla.org/en-US/profiles/momoto/) / [Coderwall](https://coderwall.com/momoto)
-- [Transifex](https://www.transifex.com/user/profile/momoto/) / [LinkedIn](https://www.linkedin.com/in/seijimomoto) / [Facebook](https://www.facebook.com/seiji.momoto)
 - mirgrate from http://seijimomoto.blogspot.jp/ and from http://momoto.github.io
 
 **About me**
