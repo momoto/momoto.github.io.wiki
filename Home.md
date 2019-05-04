@@ -1,14 +1,6 @@
-# Welcome
-
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
-
 ## Profiles
 
 - mirgrate from http://seijimomoto.blogspot.jp/ and from http://momoto.github.io
-
-**About me**
-
-> A software engineer living in Tokyo, who has worked in the information technology industry in Japan. Specifically, I have worked in the Open-source software (**OSS**) field as a web developer for 3+ years and have worked in the Enterprise resource planning (**ERP**) field as a software engineer for 4+ years. Interested in: Enterprise resource planning (**ERP**).
 
 **Disclaimer**
 
